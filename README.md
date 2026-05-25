@@ -1,5 +1,6 @@
 # ⚽ FC Mobile Vietnam phiên bản dành cho Scratch
-
+## ⬇️ Link tải
+- https://drive.google.com/file/d/1SG79qxLQBrjxxwePBFENK4c4U36CVs3o/view?usp=sharing
 ## ✨ Tính Năng
 
 - 🎥 Intro cinematic HD
